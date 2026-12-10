@@ -1,0 +1,38 @@
+# Каталоги сборки и распространения
+build/
+dist/
+AppDir/
+.build/
+*.AppImage
+
+# Собранные файлы
+*.exe
+*.dll
+*.so
+*.so.*
+*.a
+*.o
+*.obj
+
+# Файлы, созданные CMake и Qt Creator
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+*_autogen/
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+.qmake.stash
+Makefile
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.pro.user
+
+# Личные пути машины: в репозиторий идёт только env.bat.example
+env.bat
+
+# Отчёты самопроверки
+selfcheck*.txt

@@ -228,6 +228,4 @@ chmod +x scripts/deploy_linux.sh
 
 ---
 
-## Ссылка на Git-репозиторий
 
-`https://github.com/<ваш-логин>/DeployDemo` — замените на реальный адрес после публикации.
